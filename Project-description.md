@@ -9,5 +9,5 @@
 * **ex-3** - List & adapters ([video](https://www.youtube.com/watch?v=vGwGVnrjN0w), [lecture](https://drive.google.com/open?id=1gWQ2Qxkx0lEe6ixcj70PO097Dlxvcg30OWySLDw723Y), [code](https://github.com/Android-Academy-MSK/Lecture3-Code), [homework](https://drive.google.com/open?id=12ldb5YHI7zc2iNyyiybXCjMsGGaZKOB2Se23JKzRb5w))
 * **ex-4** - Threads ([video](https://www.youtube.com/watch?v=aoAZYbOLFCc), [lecture](https://drive.google.com/open?id=1xu7T1kC_bT1FU0nezh8qBcqUHCbteKI2QiFvMbeCk38), [code](https://github.com/Android-Academy-MSK/Lecture4-Code), [homework](https://drive.google.com/open?id=1grNy0TN6tu1pBFVcZsxgDRs-ObV4zqyrYRU8PLp6u8w), [synchronisation task solution](https://github.com/Android-Academy-MSK/Lecture4-Exercise))
 
-
+* **ex-6** - Persistency (video will be here soon, [lecture](https://docs.google.com/presentation/d/1yMHI0p0zXAcnCILEEJkovbLzM_6bPZ-sxtgUlvkM3fU/edit), [code](https://github.com/Android-Academy-MSK/Lecture6-Code), [homework](https://docs.google.com/presentation/d/1cQ4W7FtwM2vJXWA_mPF8rltga4GK0TyF0d4Q1e4SXp0/edit#slide=id.g468a648dfb_0_3), task solution will be here soon)
 
